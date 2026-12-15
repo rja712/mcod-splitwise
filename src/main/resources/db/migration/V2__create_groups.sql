@@ -1,0 +1,7 @@
+CREATE TABLE groups (
+    id        BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name      VARCHAR(255) NOT NULL,
+    strategy  VARCHAR(50)  NOT NULL,
+    simplify  BOOLEAN      NOT NULL DEFAULT FALSE,
+    is_direct BOOLEAN      NOT NULL DEFAULT FALSE
+);
