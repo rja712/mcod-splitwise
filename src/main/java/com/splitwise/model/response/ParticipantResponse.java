@@ -1,10 +1,13 @@
 package com.splitwise.model.response;
 
+import lombok.Data;
+
 import java.math.BigDecimal;
 
-public record ParticipantResponse(
-        Long userId,
-        BigDecimal param,
-        BigDecimal amount
-) {
+@Data
+public class ParticipantResponse {
+
+    private Long userId;
+    private BigDecimal param;
+    private BigDecimal amount;
 }

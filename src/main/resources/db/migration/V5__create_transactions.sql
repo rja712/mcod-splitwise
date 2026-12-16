@@ -10,10 +10,8 @@ CREATE TABLE transactions (
 
     CHECK (type IN ('EXPENSE', 'SETTLEMENT')),
     CHECK (amount > 0),
-    -- EXPENSE rows must link to an expense. SETTLEMENT rows must not.
-    CHECK ((type = 'EXPENSE' AND expense_id IS NOT NULL)
-        OR (type = 'SETTLEMENT' AND expense_id IS NULL)),
-    -- Self-rows allowed for expenses only.
+
+    CHECK ((type = 'EXPENSE' AND expense_id IS NOT NULL) OR (type = 'SETTLEMENT' AND expense_id IS NULL)),
     CHECK (type <> 'SETTLEMENT' OR payer_id <> receiver_id),
 
     FOREIGN KEY (group_id)    REFERENCES groups (id),

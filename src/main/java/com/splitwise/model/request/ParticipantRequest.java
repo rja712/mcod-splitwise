@@ -1,9 +1,12 @@
 package com.splitwise.model.request;
 
+import lombok.Data;
+
 import java.math.BigDecimal;
 
-public record ParticipantRequest(
-        Long userId,
-        BigDecimal param
-) {
+@Data
+public class ParticipantRequest {
+
+    private Long userId;
+    private BigDecimal param;
 }

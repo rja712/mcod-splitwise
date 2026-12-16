@@ -1,10 +1,13 @@
 package com.splitwise.model.entity;
 
+import lombok.Data;
+
 import java.math.BigDecimal;
 
 /** One item in the expenses.participants JSON. */
-public record ExpenseParticipant(
-        Long userId,
-        BigDecimal param
-) {
+@Data
+public class ExpenseParticipant {
+
+    private Long userId;
+    private BigDecimal param;
 }

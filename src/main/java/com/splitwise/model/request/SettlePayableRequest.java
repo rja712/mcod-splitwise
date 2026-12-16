@@ -1,8 +1,11 @@
 package com.splitwise.model.request;
 
+import lombok.Data;
+
 import java.math.BigDecimal;
 
-public record SettlePayableRequest(
-        BigDecimal amount
-) {
+@Data
+public class SettlePayableRequest {
+
+    private BigDecimal amount;
 }

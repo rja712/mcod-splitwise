@@ -1,14 +1,17 @@
 package com.splitwise.model.response;
 
+import lombok.Data;
+
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
-public record PayableResponse(
-        Long id,
-        Long groupId,
-        Long payerId,
-        Long receiverId,
-        BigDecimal amount,
-        LocalDateTime updatedAt
-) {
+@Data
+public class PayableResponse {
+
+    private Long id;
+    private Long groupId;
+    private Long payerId;
+    private Long receiverId;
+    private BigDecimal amount;
+    private LocalDateTime updatedAt;
 }
